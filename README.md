@@ -7,7 +7,7 @@ A simple and responsive resume website built using **HTML5** and **CSS3**. This 
 ## 🌐 Live Demo
 
 🔗 **View Resume:**  
-https://tusharbisht252.github.io/Resume/
+https://tusharbisht252.github.io/resume/
 
 > **Note:** Replace **Resume** in the URL if your repository has a different name.
 
